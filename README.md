@@ -117,13 +117,6 @@ The word reader looks at your last ten webcam frames together. I sent it ten fra
 
 Every project page says how to run it, what to look at first, and what it gets wrong.
 
-## What I haven't proved
-
-- Nobody has learned guitar with the guitar app yet.
-- The sign readers have no accuracy figure, because I haven't measured them on enough people.
-- I don't know yet whether the PDF reader's graph beats plain search.
-- The trading desk has no result worth showing.
-
 ## Say hello
 
 Played with something? I'd like to know what happened, above all if it broke. Open an issue on that project and tell me what you did.
