@@ -1,8 +1,10 @@
-<p><img src="img/hero.svg" width="100%" alt="I build software that hears, sees, reads, remembers and decides. Each word is drawn out of the source code of the project behind it"></p>
+<p><a href="https://dhruvj2k4.github.io"><img src="img/hero.svg" width="100%" alt="I build software that hears, sees, reads, remembers and decides. Each word is drawn out of the source code of the project behind it"></a></p>
 
 I'm dhruv. You can play guitar at my software, or hold up a hand to it.
 
 The guitar app works out which note you hit, on your own device. The sign readers know 24 letters and 20 words so far. The rest of what's here reads PDFs, keeps every version of a prompt, or puts two bots in a conversation and marks it.
+
+**[Play with all of it on my site](https://dhruvj2k4.github.io)**
 
 [Five to start with](#five-to-start-with) &nbsp;&nbsp; [Three results](#three-results-worth-a-look) &nbsp;&nbsp; [Everything I've made](#everything-ive-made) &nbsp;&nbsp; [What I haven't proved](#what-i-havent-proved) &nbsp;&nbsp; [Say hello](#say-hello)
 
@@ -56,7 +58,7 @@ The letters in each picture are that project's own code.
 
 ### 1. A string repeats itself, and that's the note
 
-The guitar app slides a copy of the sound along itself until the two line up. Here they line up after 401 samples, which is 110 times a second, which is an A.
+The guitar app slides a copy of the sound along itself until the two line up. Here they line up after 401 samples, which is 110 times a second, which is an A. [Slide it yourself](https://dhruvj2k4.github.io/#slide)
 
 <p><img src="img/how-guitar.svg" width="100%" alt="A wave and its copy sliding over it. They line up 401 samples along, which is 110.0 hertz, the note A2"></p>
 
@@ -76,11 +78,11 @@ I made 50,000 pretend loan applicants with unfairness built in, and trained four
 
 <p><img src="img/how-bias.svg" width="100%" alt="Loans approved per 1,000 men and per 1,000 women. In the data 228 and 5. Logistic regression 104 and 0. Decision tree 88 and 1. Random forest 0 and 0. Gradient boosting 29 and 0"></p>
 
-The random forest approved no men and no women. No gap, so it passes a fairness check, and it's still 85% accurate, because most people in the data were turned down anyway. [The whole study](https://github.com/DhruvJ2k4/Bias_Detection_Mitigation-ResearchPaper)
+The random forest approved no men and no women. No gap, so it passes a fairness check, and it's still 85% accurate, because most people in the data were turned down anyway. [Try the four models](https://dhruvj2k4.github.io/#loans), or read [the whole study](https://github.com/DhruvJ2k4/Bias_Detection_Mitigation-ResearchPaper)
 
 ### 3. Pure noise is the sign for "hat"
 
-The word reader looks at your last ten webcam frames together. I sent it ten frames of random dots, and it answered "hat" with a score of 0.61. It has learned 20 words and has never been taught what "nothing" looks like.
+The word reader looks at your last ten webcam frames together. I sent it ten frames of random dots, and it answered "hat" with a score of 0.61. It has learned 20 words and has never been taught what "nothing" looks like. [Show it something odd](https://dhruvj2k4.github.io/#hat)
 
 <details>
 <summary>How it reads a word</summary>
