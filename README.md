@@ -1,8 +1,8 @@
 [![Dhruv Jadav · Product, forward-deployed engineering and applied AI](img/on-the-line.jpg)](https://dhruvj2k4.github.io/)
 
-I like finding the work people have quietly learned to live with. At SquadStack, one of those jobs was sending clients new numbers every morning. I built a report the team could share once and let the data refresh itself.
+I build AI tools with the people who’ll use them. My favourite problems usually start with “we just do it by hand.” One team was sending clients new numbers every morning. I built a report they could share once and let the data refresh itself.
 
-I’ve worked on everything from a Hindi–English onboarding journey that handled **25,000+ connected minutes** to a guitar tuner that runs entirely in a browser. I’m interested in **forward-deployed engineering** because I like working with the people who will use what I build, from the first conversation through rollout.
+I’m drawn to **forward-deployed engineering** because I like being there for the first messy walkthrough, the rollout and the feedback that changes what I build next.
 
 **[Portfolio](https://dhruvj2k4.github.io/)** · [Résumé](https://dhruvj2k4.github.io/Dhruv-Jadav.pdf) · [LinkedIn](https://www.linkedin.com/in/dhruv-kalpesh-jadav-937993247/) · [Email](mailto:dhruv4jadav@gmail.com)
 
