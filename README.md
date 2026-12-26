@@ -1,8 +1,8 @@
 [![Dhruv Jadav · Product, forward-deployed engineering and applied AI](img/on-the-line.jpg)](https://dhruvj2k4.github.io/)
 
-I build AI tools with the people who’ll use them. My favourite problems usually start with “we just do it by hand.” One team was sending clients new numbers every morning. I built a report they could share once and let the data refresh itself.
+**How do you turn “maybe Monday” into a regression test?** I built a simulator for a brokerage where one model plays a hesitant customer, a second handles the call and a third checks whether the agent mistook hesitation for consent.
 
-I’m drawn to **forward-deployed engineering** because I like being there for the first messy walkthrough, the rollout and the feedback that changes what I build next.
+That’s what draws me to **forward-deployed engineering**. I get to sit with the team, hear where a product gets awkward, and build a way to test the fix.
 
 **[Portfolio](https://dhruvj2k4.github.io/)** · [Résumé](https://dhruvj2k4.github.io/Dhruv-Jadav.pdf) · [LinkedIn](https://www.linkedin.com/in/dhruv-kalpesh-jadav-937993247/) · [Email](mailto:dhruv4jadav@gmail.com)
 
@@ -12,21 +12,21 @@ I’m drawn to **forward-deployed engineering** because I like being there for t
 <a href="https://dhruvj2k4.github.io/#open"><img width="49%" src="img/strum.jpg" alt="01 · Strum a guitar drawn in source code"></a>
 <a href="https://dhruvj2k4.github.io/#market"><img width="49%" src="img/split.jpg" alt="02 · Take one share through a series of splits and bonuses"></a>
 <br>
-<a href="https://dhruvj2k4.github.io/work/conversation-lab/"><img width="49%" src="img/agent.jpg" alt="03 · Change the simulated lead and see how the agent handles a deadline"></a>
+<a href="https://dhruvj2k4.github.io/#calls"><img width="49%" src="img/agent.jpg" alt="03 · Change the simulated lead and see how the agent handles a deadline"></a>
 <a href="https://dhruvj2k4.github.io/#pages"><img width="49%" src="img/sources.jpg" alt="04 · Follow a paper through semantic search, a knowledge graph and a search agent"></a>
 </p>
 
-**01 · [ElectricGuitar101](https://github.com/DhruvJ2k4/ElectricGuitar101)**<br>
-A guitar teacher that listens in the browser. I turned pitch estimates into instructions a new player can act on. [Try the tuner →](https://dhruvj2k4.github.io/work/guitar/)
+**01 · [ElectricGuitar101](https://dhruvj2k4.github.io/work/guitar/)** · [Source ↗](https://github.com/DhruvJ2k4/ElectricGuitar101)<br>
+A guitar teacher that listens in the browser. I turned pitch estimates into instructions a new player can act on.
 
-**02 · [Market data platform](https://github.com/DhruvJ2k4/platform)**<br>
-A historical data engine for Indian equities. I built the pipeline to keep future announcements out of earlier decisions. [Replay a market week →](https://dhruvj2k4.github.io/work/market-data/)
+**02 · [Market data platform](https://dhruvj2k4.github.io/work/market-data/)** · [Source ↗](https://github.com/DhruvJ2k4/platform)<br>
+A historical data engine for Indian equities. I built the pipeline to keep future announcements out of earlier decisions.
 
-**03 · [Conversation Lab](https://github.com/DhruvJ2k4/bot-conversation-lab)**<br>
-I built a two-agent harness to test a voice agent against simulated leads. A separate judge scores how it handles hesitation, deadlines and opt-outs. [Change the caller’s request →](https://dhruvj2k4.github.io/work/conversation-lab/)
+**03 · [Conversation Lab](https://dhruvj2k4.github.io/work/conversation-lab/)** · [Source ↗](https://github.com/DhruvJ2k4/bot-conversation-lab)<br>
+I built a two-agent harness to test a voice agent against simulated leads. A separate judge scores how it handles hesitation, deadlines and opt-outs.
 
-**04 · [KnowledgeGraph-RAG](https://github.com/DhruvJ2k4/KnowledgeGraph-RAG)**<br>
-My search agent combines FAISS and Neo4j to connect concepts across PDFs and trace answers to the page. [Trace an answer →](https://dhruvj2k4.github.io/work/ai-systems/)
+**04 · [KnowledgeGraph-RAG](https://dhruvj2k4.github.io/work/ai-systems/)** · [Source ↗](https://github.com/DhruvJ2k4/KnowledgeGraph-RAG)<br>
+I paired FAISS with Neo4j to trace answers back to PDFs. [Remove a passage](https://dhruvj2k4.github.io/work/ai-systems/#bridge) to see which part of an answer still holds.
 
 <details>
 <summary><strong>A question I’m still working on</strong> · Would a steadier tuner help a beginner finish faster?</summary>
